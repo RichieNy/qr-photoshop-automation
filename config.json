@@ -1,0 +1,23 @@
+{
+  "inputCsv": "data/codes.csv",
+  "output": {
+    "qrFolder": "output/qr-codes",
+    "exportFolder": "output/exports",
+    "logFile": "output/export-log.txt"
+  },
+  "photoshop": {
+    "templateFile": "assets/template.psd",
+    "placeholderLayerName": "QR_PLACEHOLDER",
+    "exportFormat": "png"
+  },
+  "qr": {
+    "width": 1000,
+    "margin": 2,
+    "type": "png",
+    "errorCorrectionLevel": "H",
+    "color": {
+      "dark": "#000000",
+      "light": "#FFFFFF"
+    }
+  }
+}
